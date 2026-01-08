@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Практична робота №5\nМобільний калькулятор"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:paddingBottom="12dp" />
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1) Порівняння надійності (Приклад 3.1)"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp" />
+
+        <EditText
+            android:id="@+id/edOmegaOc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ω_oc (частота відмов одноколової), 1/рік"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edTBocHours"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="tв,oc (середня тривалість відновлення), год"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edKpMaxHours"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="kп,max у годинах (макс. плановий простій), год"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edOmegaSv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ω_св (частота відмов секційного вимикача), 1/рік"
+            android:inputType="numberDecimal" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="10dp">
+
+            <Button
+                android:id="@+id/btnFillReliability"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Заповнити (контрольний)" />
+
+            <Button
+                android:id="@+id/btnCalcReliability"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                android:text="Розрахувати" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvReliabilityResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Результат..."
+            android:paddingTop="8dp"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2) Збитки від перерв (Приклад 3.2)"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:paddingTop="12dp"
+            android:paddingBottom="8dp" />
+
+        <EditText
+            android:id="@+id/edOmega"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ω (частота відмов), 1/рік"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edTBYears"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="tв (тривалість відновлення), роки (наприклад 0.045)"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edKp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="kп (коеф. планового простою), безрозмірний"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edPm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Pм (потужність навантаження), кВт"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edTm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tм (тривалість максимуму), год/рік"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edZa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Зпер,а (питомі збитки аварійні), грн/кВт·год"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edZp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Зпер,п (питомі збитки планові), грн/кВт·год"
+            android:inputType="numberDecimal" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="10dp">
+
+            <Button
+                android:id="@+id/btnFillLosses"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Заповнити (контрольний)" />
+
+            <Button
+                android:id="@+id/btnCalcLosses"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                android:text="Розрахувати" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvLossesResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Результат..."
+            android:paddingTop="8dp"
+            android:paddingBottom="14dp" />
+
+        <Button
+            android:id="@+id/btnClearAll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Очистити все" />
+
+    </LinearLayout>
+</ScrollView>
